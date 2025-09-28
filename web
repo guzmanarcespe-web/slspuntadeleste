@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLS Punta del Este</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <nav class="navbar">
+      <ul>
+        <li><a href="#proyecto">PROYECTO</a></li>
+        <li><a href="#servicios">SERVICIOS</a></li>
+        <li><a href="#membresias">MEMBRESÍAS</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+      </ul>
+    </nav>
+    <div class="hero-text">
+      <h1>UN PARAÍSO DE PLACERES INESPERADOS</h1>
+      <p class="logo">SLS <br> Hotels & Residences <br> Punta del Este</p>
+    </div>
+  </header>
+
+  <!-- PROYECTO -->
+  <section id="proyecto" class="section">
+    <div class="text">
+      <h2>PROYECTO</h2>
+      <p>
+        Residencias exclusivas con vistas impactantes, diseño de primer nivel y la inconfundible energía de SLS.
+        Dos torres icónicas que definen un estilo de vida donde los servicios de hotel, la gastronomía vibrante y los espacios
+        inspiradores se unen como solo SLS sabe hacerlo.
+      </p>
+    </div>
+    <div class="image">
+      <img src="assets/proyecto.jpg" alt="Habitación SLS">
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section reverse">
+    <div class="text">
+      <h2>SERVICIOS</h2>
+      <p>
+        Un rooftop que enmarca el atardecer. Un spa que detiene el tiempo.
+        Una pileta interior, otra exterior y una cancha de paddle frente al mar.
+        Cada espacio fue diseñado para disfrutar, pensado para sorprender.
+        En SLS los momentos no son solo servicios: son parte del arte de vivir bien.
+      </p>
+    </div>
+    <div class="image">
+      <img src="assets/servicios.jpg" alt="Piscina SLS">
+    </div>
+  </section>
+
+  <!-- MEMBRESÍAS -->
+  <section id="membresias" class="section">
+    <div class="text">
+      <h2>MEMBRESÍAS</h2>
+      <p>
+        Vive experiencias inolvidables con Dis-loyalty. Descubre nuevos hoteles en todo el mundo y disfruta de un 50% de descuento en tu estancia durante los primeros 3 meses desde su apertura.
+        Como miembro, disfruta de un 20% de descuento en tu primera estancia en cualquiera de nuestros más de 100 hoteles en 50 destinos impresionantes.
+      </p>
+    </div>
+    <div class="image">
+      <img src="assets/membresias.jpg" alt="Membresías SLS">
+    </div>
+  </section>
+
+  <!-- FRASE DESTACADA -->
+  <section class="highlight">
+    <h2>ENTRE EL BOSQUE Y EL MAR, <br> UN ESTILO DE VIDA ÚNICO</h2>
+    <img src="assets/vida.jpg" alt="Amigos disfrutando">
+  </section>
+
+  <!-- CONTACTO -->
+  <footer id="contacto">
+    <div class="contact">
+      <h2>CONTACTO</h2>
+      <p>Explora otra forma de vida en nuestras redes:<br>
+      <a href="#">INSTAGRAM</a> | <a href="#">TIKTOK</a></p>
+      <p>Email: <a href="mailto:info@slspuntadeleste.com">info@slspuntadeleste.com</a></p>
+      <p class="rights">Todos los derechos reservados ®</p>
+      <p class="logo">SLS Hotels & Residences</p>
+    </div>
+  </footer>
+
+</body>
+</html>
